@@ -1,2 +1,25 @@
-# neeleshpandey
-M.Sc. Planetary Sciences &amp; Space Exploration at Freie Universität Berlin. Interested in exoplanets, planetary atmospheres, magnetospheres, planet formation, and habitability. Published researcher with experience in numerical modelling, data analysis, and scientific computing. Currently working on protoplanetary disk chemistry and exoplanet studies.
+# Neelesh Pandey
+
+M.Sc. Planetary Sciences and Space Exploration
+Freie Universität Berlin
+
+Research Interests:
+- Exoplanets
+- Planetary Atmospheres
+- Magnetospheres
+- Planet Formation
+- Habitability
+
+Skills:
+- Python
+- Scientific Computing
+- Data Analysis
+- Numerical Modelling
+
+Publication:
+- Review: Chemical Structures and Stability of Carbon-doped Graphene Nanomaterials (2022)
+
+Current Projects:
+- C/O Ratio Evolution in Protoplanetary Disks
+- Exoplanet Transit Analysis
+- Jupiter Magnetosphere Studies
